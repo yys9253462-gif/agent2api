@@ -5,3 +5,6 @@
 # 报错提示，只是静默不跑）。只约束 .githooks/ 下的文件，仓库其余部分
 # 维持现状，不做全仓库行尾规范化。
 .githooks/** text eol=lf
+
+# 跨平台 Shell 脚本必须以 LF 检出，避免传到 Linux 后触发解释器或 $'\r' 报错。
+*.sh text eol=lf
